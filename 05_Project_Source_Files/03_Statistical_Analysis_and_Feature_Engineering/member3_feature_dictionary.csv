@@ -1,0 +1,5 @@
+Feature,Description
+any_prior_inpatient,1 if the patient had at least one previous inpatient visit; otherwise 0.
+any_prior_emergency,1 if the patient had at least one previous emergency visit; otherwise 0.
+any_prior_outpatient,1 if the patient had at least one previous outpatient visit; otherwise 0.
+medications_per_hospital_day,Number of medications divided by length of hospital stay in days.
