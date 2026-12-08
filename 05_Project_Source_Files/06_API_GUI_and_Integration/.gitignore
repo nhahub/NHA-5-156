@@ -1,0 +1,18 @@
+# Local runtime data and generated model/report artifacts
+monitoring/predictions_log.jsonl
+monitoring/reports/
+mlruns/
+mlruns_migration_copy/
+mlflow*.db
+models/versions/
+.venv-training/
+venv/
+__pycache__/
+*.py[cod]
+# Local caches and credentials
+.pytest_cache/
+.env
+.env.*
+
+# Local outcome labels
+monitoring/outcomes.csv

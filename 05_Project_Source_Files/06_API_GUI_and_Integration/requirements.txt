@@ -1,0 +1,11 @@
+fastapi==0.165.0
+opentelemetry-api<1.46
+uvicorn==0.54.0
+pydantic==2.13.5
+xgboost==3.4.1
+scikit-learn==1.9.1
+pandas==3.0.5
+joblib
+# for tests only
+pytest
+httpx
