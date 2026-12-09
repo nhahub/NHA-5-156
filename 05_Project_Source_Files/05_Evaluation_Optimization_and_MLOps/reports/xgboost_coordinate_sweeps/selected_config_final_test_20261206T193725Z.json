@@ -1,0 +1,64 @@
+{
+  "selected_parameters": {
+    "n_estimators": 1000,
+    "min_child_weight": 10,
+    "max_depth": 6,
+    "learning_rate": 0.01,
+    "subsample": 0.6,
+    "colsample_bytree": 0.6,
+    "reg_lambda": 3.0
+  },
+  "final_imbalanced_test_metrics": {
+    "pr_auc": 0.1577443000900547,
+    "roc_auc": 0.640013838373647,
+    "threshold": 0.5,
+    "precision": 0.13056420906888197,
+    "recall": 0.6165413533834586,
+    "f1": 0.21549360146252286,
+    "balanced_accuracy": 0.6024191769375906,
+    "accuracy": 0.5908711714932666,
+    "brier": 0.2529074251651764,
+    "flagged_pct": 43.03718269574544,
+    "tn": 35892,
+    "fp": 25118,
+    "fn": 2346,
+    "tp": 3772
+  },
+  "train_file": "D:\\5-Learning\\Courses\\DEPI\\Final Project\\readmission-api\\readmission-api\\member3_candidate_features_after_imbalance.csv",
+  "test_file": "D:\\5-Learning\\Courses\\DEPI\\Final Project\\readmission-api\\readmission-api\\member3_candidate_features.csv",
+  "features_used": [
+    "discharge_disposition_id_2",
+    "discharge_disposition_id_1",
+    "number_diagnoses",
+    "number_inpatient",
+    "time_in_hospital",
+    "medications_per_hospital_day",
+    "any_prior_inpatient",
+    "num_medications",
+    "num_lab_procedures",
+    "service_utilization",
+    "age",
+    "insulin",
+    "diag_1_Respiratory",
+    "numchange",
+    "any_prior_emergency",
+    "number_emergency",
+    "discharge_disposition_id_28",
+    "num_procedures",
+    "diag_1_Injury",
+    "diabetesMed",
+    "diag_1_Circulatory",
+    "any_prior_outpatient",
+    "change",
+    "number_outpatient"
+  ],
+  "dropped_from_train": [
+    "metformin",
+    "admission_type_id_3"
+  ],
+  "dropped_from_test": [
+    "discharge_disposition_id_10",
+    "repaglinide"
+  ],
+  "note": "Per-value selection used balanced-file validation PR-AUC; imbalanced test used only once on the final combined configuration."
+}

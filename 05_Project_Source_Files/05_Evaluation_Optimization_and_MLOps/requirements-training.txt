@@ -1,0 +1,8 @@
+# Training environment for scripts/train_model.py
+# Pin the complete direct and numerical stack used by the reproducible trainer.
+numpy==2.5.5
+pandas==3.0.5
+scikit-learn==1.9.1
+xgboost==3.4.1
+joblib==1.6.0
+mlflow==3.18.0
